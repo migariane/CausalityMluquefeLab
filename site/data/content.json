@@ -425,7 +425,7 @@
         "es": "Estimación dirigida del efecto medio del tratamiento con Super Learner.",
         "en": "Targeted estimation of the average treatment effect with Super Learner."
       },
-      "url": "https://github.com/migariane/meltmle"
+      "url": "https://github.com/migariane/eltmle"
     },
     {
       "id": "cvauroc",
